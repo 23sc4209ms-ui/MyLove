@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Instructions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #fff5e1 100%);
+            padding: 40px 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(233, 30, 99, 0.1);
+        }
+
+        h1 {
+            color: #e91e63;
+            margin-bottom: 30px;
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #e91e63;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        h3 {
+            color: #ff6e9f;
+            margin: 20px 0 10px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ol, ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e91e63;
+        }
+
+        .code-block {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #e91e63;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+
+        .code-block code {
+            background: transparent;
+            padding: 0;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .step {
+            background: #fff0f5;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #e91e63;
+        }
+
+        .highlight {
+            background: #ffeef8;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .emoji {
+            font-size: 20px;
+            margin-right: 5px;
+        }
+
+        a {
+            color: #e91e63;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            background: #e91e63;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            background: #ff6e9f;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Website</a>
+
+        <h1><span class="emoji">💕</span>GitHub Pages Setup Guide</h1>
+
+        <p>Follow these steps to get your Valentine's website live on GitHub Pages!</p>
+
+        <div class="step">
+            <h2><span class="emoji">1️⃣</span> Create a GitHub Account</h2>
+            <ol>
+                <li>Visit <a href="https://github.com" target="_blank">github.com</a></li>
+                <li>Click "Sign up" in the top right</li>
+                <li>Complete the registration process</li>
+                <li>Verify your email address</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">2️⃣</span> Create a New Repository</h2>
+            <ol>
+                <li>Click the "+" icon in the top right corner (next to your profile picture)</li>
+                <li>Select "New repository"</li>
+                <li>Name it: <code>valentine-website</code></li>
+                <li>Add a description: "A special Valentine's website"</li>
+                <li>Select <strong>Public</strong> (Important for GitHub Pages!)</li>
+                <li>Check "Add a README file"</li>
+                <li>Click "Create repository"</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">3️⃣</span> Upload Your Files</h2>
+
+            <h3>Easiest Method: GitHub Web Interface</h3>
+            <ol>
+                <li>In your new repository, click "Add file" dropdown</li>
+                <li>Select "Upload files"</li>
+                <li>Drag and drop these files:
+                    <ul>
+                        <li><code>index.html</code></li>
+                        <li><code>styles.css</code></li>
+                        <li><code>script.js</code></li>
+                    </ul>
+                </li>
+                <li>Add a commit message: "Add Valentine's website files"</li>
+                <li>Click "Commit changes"</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">4️⃣</span> Enable GitHub Pages</h2>
+            <ol>
+                <li>Go to your repository</li>
+                <li>Click "Settings" (top right)</li>
+                <li>In the left menu, click "Pages"</li>
+                <li>Under "Build and deployment", select:
+                    <ul>
+                        <li>Source: <strong>Deploy from a branch</strong></li>
+                        <li>Branch: <strong>main</strong></li>
+                        <li>Folder: <strong>/ (root)</strong></li>
+                    </ul>
+                </li>
+                <li>Click "Save"</li>
+                <li>Wait 1-2 minutes for deployment</li>
+            </ol>
+
+            <div class="highlight">
+                <p><strong>✓ Success!</strong> Your site will be live at:<br>
+                <code>https://YOUR-USERNAME.github.io/valentine-website</code></p>
+            </div>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">5️⃣</span> Customize Your Website</h2>
+            <p>Now it's time to make it personal! Edit these files directly on GitHub:</p>
+
+            <h3>Change the Special Message</h3>
+            <ol>
+                <li>Open <code>index.html</code></li>
+                <li>Click the pencil icon (✏️) to edit</li>
+                <li>Find and update:
+                    <ul>
+                        <li>The main title</li>
+                        <li>The love message</li>
+                        <li>The letter content</li>
+                        <li>"Why I Love You" reasons</li>
+                    </ul>
+                </li>
+                <li>Scroll down and click "Commit changes"</li>
+                <li>Wait 1-2 minutes for changes to appear</li>
+            </ol>
+
+            <h3>Add Your Custom Reasons</h3>
+            <p>Find this section in <code>index.html</code>:</p>
+            <div class="code-block">
+                <code>
+&lt;div class="reason-card"&gt;<br>
+&nbsp;&nbsp;&lt;span class="reason-emoji"&gt;😊&lt;/span&gt;<br>
+&nbsp;&nbsp;&lt;h3&gt;Custom Title&lt;/h3&gt;<br>
+&nbsp;&nbsp;&lt;p&gt;Your reason here&lt;/p&gt;<br>
+&lt;/div&gt;
+                </code>
+            </div>
+
+            <h3>Add Custom Messages</h3>
+            <p>Find the Messages section and update the text within each message box.</p>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">6️⃣</span> Add Photos (Optional)</h2>
+            <ol>
+                <li>In your repository, click "Add file" → "Upload files"</li>
+                <li>Upload your couple photos (JPG, PNG)</li>
+                <li>Commit the images</li>
+                <li>Edit <code>index.html</code> to reference your images</li>
+                <li>Replace gallery placeholder divs with:
+                    <div class="code-block">
+                        <code>&lt;img src="your-photo.jpg" alt="Us"&gt;</code>
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">7️⃣</span> Share Your Link!</h2>
+            <p>Your website is now live! 🎉</p>
+            <p>Share this link with your girlfriend:</p>
+            <p style="font-size: 18px; font-weight: bold;">
+                <code>https://YOUR-USERNAME.github.io/valentine-website</code>
+            </p>
+
+            <p>Pro tip: You can create a QR code for the link at <a href="https://qr-code-generator.com" target="_blank">qr-code-generator.com</a> and send it to her!</p>
+        </div>
+
+        <div class="step">
+            <h2><span class="emoji">❓</span> Troubleshooting</h2>
+
+            <h3>Site not loading?</h3>
+            <ul>
+                <li>Wait 2-5 minutes for GitHub Pages to deploy</li>
+                <li>Clear your browser cache (Ctrl+Shift+Del)</li>
+                <li>Check that index.html is in the root folder</li>
+                <li>Verify your repository is set to Public</li>
+            </ul>
+
+            <h3>Styles not showing?</h3>
+            <ul>
+                <li>Ensure styles.css is in the same folder as index.html</li>
+                <li>Check file names are exactly correct (case-sensitive)</li>
+                <li>Clear browser cache and refresh</li>
+            </ul>
+
+            <h3>JavaScript features not working?</h3>
+            <ul>
+                <li>Make sure script.js is in the root folder</li>
+                <li>Open Developer Tools (F12) and check the Console for errors</li>
+                <li>Try a different browser</li>
+            </ul>
+
+            <h3>Still having issues?</h3>
+            <p>Check the <a href="https://docs.github.com/en/pages" target="_blank">GitHub Pages Documentation</a></p>
+        </div>
+
+        <div class="highlight">
+            <h2><span class="emoji">✨</span>Making It Extra Special</h2>
+            <ul>
+                <li><strong>Add inside jokes</strong> to the messages section</li>
+                <li><strong>Use your favorite photos</strong> in the gallery</li>
+                <li><strong>Write a personal poem or quote</strong> in the love letter</li>
+                <li><strong>List specific memories</strong> for the "Why I Love You" reasons</li>
+                <li><strong>Add background music</strong> (advanced)</li>
+                <li><strong>Change colors</strong> to match her favorites</li>
+            </ul>
+        </div>
+
+        <hr style="margin: 40px 0; border: 1px solid #e91e63; opacity: 0.3;">
+
+        <p style="text-align: center; color: #999; font-size: 14px;">
+            Made with love 💕<br>
+            Last updated: February 2026
+        </p>
+    </div>
+</body>
+</html>

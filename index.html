@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day 💕</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <span class="logo">💕 Our Love Story</span>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#messages" class="nav-link">Messages</a>
+                    <a href="#countdown" class="nav-link">Fun</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="floating-hearts">
+                <span class="heart">❤️</span>
+                <span class="heart">💕</span>
+                <span class="heart">💖</span>
+                <span class="heart">💗</span>
+                <span class="heart">💝</span>
+            </div>
+
+            <div class="hero-content">
+                <h1 class="title">Happy Valentine's Day!</h1>
+                <p class="subtitle">To my one and only</p>
+                
+                <div class="love-message">
+                    <p>Every day with you is a gift, but today we celebrate the love that makes every moment special.</p>
+                </div>
+
+                <button class="btn-primary" onclick="openLetter()">💌 Open My Letter</button>
+            </div>
+
+            <div class="bottom-wave"></div>
+        </section>
+
+        <!-- Reasons Why Section -->
+        <section class="reasons">
+            <h2>Why I Love You</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <span class="reason-emoji">😊</span>
+                    <h3>Your Smile</h3>
+                    <p>Makes even my worst days instantly better</p>
+                </div>
+                <div class="reason-card">
+                    <span class="reason-emoji">🌟</span>
+                    <h3>Your Kindness</h3>
+                    <p>You light up everyone's world around you</p>
+                </div>
+                <div class="reason-card">
+                    <span class="reason-emoji">🎨</span>
+                    <h3>Your Creativity</h3>
+                    <p>You see beauty in everything you do</p>
+                </div>
+                <div class="reason-card">
+                    <span class="reason-emoji">💪</span>
+                    <h3>Your Strength</h3>
+                    <p>You inspire me to be a better person</p>
+                </div>
+                <div class="reason-card">
+                    <span class="reason-emoji">🎵</span>
+                    <h3>Your Laugh</h3>
+                    <p>Is my favorite song in the world</p>
+                </div>
+                <div class="reason-card">
+                    <span class="reason-emoji">💫</span>
+                    <h3>Being Mine</h3>
+                    <p>Makes me the luckiest person alive</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <h2>Our Special Moments</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="0ddec452-8e0e-425b-96c8-e1bfbd8623bd.jpg" alt="Us Together" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                </div>
+                <div class="gallery-item">
+                    <img src="ee398188-1ac9-43f8-930d-53262a6d536e.jpg" alt="Our Memories" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                </div>
+                <div class="gallery-item">
+                    <img src="d4fb9d60-0fe8-4d4f-8cd2-77ddd866daa8.jpg" alt="Special Moments" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                </div>
+                <div class="gallery-item">
+                    <img src="42e6607c-2200-4efb-ae23-8acaac99787e.jpg" alt="Adventures" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                </div>
+            </div>
+            <p class="gallery-note">💡 Your beautiful moments together!</p>
+        </section>
+
+        <!-- Messages Section -->
+        <section id="messages" class="messages">
+            <h2>Love Messages</h2>
+            <div class="messages-container">
+                <div class="message-box">
+                    <p class="message-text">"You are my greatest adventure and my favorite place to be."</p>
+                    <span class="message-time">💕</span>
+                </div>
+                <div class="message-box">
+                    <p class="message-text">"Every moment with you feels like home."</p>
+                    <span class="message-time">💖</span>
+                </div>
+                <div class="message-box">
+                    <p class="message-text">"Thank you for being my person, today and every day."</p>
+                    <span class="message-time">💗</span>
+                </div>
+                <div class="message-box">
+                    <p class="message-text">"I love you more than words could ever say."</p>
+                    <span class="message-time">💝</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Interactive Section -->
+        <section id="countdown" class="fun-section">
+            <h2>Count the Love</h2>
+            <div class="interactive-box">
+                <p class="love-count">
+                    <span id="reasons-count">0</span> reasons why you're amazing! ❤️
+                </p>
+                <button class="btn-secondary" onclick="addLove()">Add Another Love 💕</button>
+                <button class="btn-secondary" onclick="reset()">Start Over 🔄</button>
+                <canvas id="confetti"></canvas>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Made with 💕 for the one I love</p>
+            <p>Happy Valentine's Day!</p>
+            <div class="footer-hearts">
+                <span>❤️ 💕 💖 💗 💝</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal for Letter -->
+    <div id="letterModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLetter()">&times;</span>
+            <div class="letter-content">
+                <h2>💌 My Dearest,</h2>
+                <p>
+                    On this special day, I want you to know just how much you mean to me. 
+                    You've filled my life with love, laughter, and countless beautiful moments 
+                    that I'll treasure forever.
+                </p>
+                <p>
+                    Every day with you is a gift. You make me want to be better, and your love 
+                    has transformed my life in ways I never thought possible.
+                </p>
+                <p>
+                    So today, and every day, I want to celebrate you and the incredible bond we share.
+                </p>
+                <p style="margin-top: 30px; font-size: 18px;">
+                    Forever yours,<br>
+                    <span style="font-size: 24px;">💕</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
